@@ -1,0 +1,18 @@
+[2026-11-30 17:17:03 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+VCD info: dumpfile dump.vcd opened for output.
+Zaman    | rst | en | jump_en | jump_addr | pc
+-----------------------------------------------
+ 10 ns |  1  | 0  |    0    |     0     |  0
+ 16 ns |  0  | 1  |    0    |     0     |  1
+ 26 ns |  0  | 1  |    0    |     0     |  2
+ 36 ns |  0  | 1  |    0    |     0     |  3
+ 46 ns |  0  | 0  |    0    |     0     |  3
+ 56 ns |  0  | 0  |    0    |     0     |  3
+ 66 ns |  0  | 1  |    1    |    20     | 20
+ 76 ns |  0  | 1  |    0    |    20     | 21
+ 86 ns |  0  | 1  |    0    |    20     | 22
+testbench.sv:66: $finish called at 92000 (1ps)
+Finding VCD file...
+./dump.vcd
+[2026-11-30 17:17:03 UTC] Opening EPWave...
+Done
